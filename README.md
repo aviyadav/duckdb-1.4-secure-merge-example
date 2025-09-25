@@ -1,1 +1,1 @@
-# duckdb-1.4-secure-merge-example
+# DUCKDB 1.4 secure merge sample
